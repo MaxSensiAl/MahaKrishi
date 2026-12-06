@@ -1,28 +1,28 @@
 {
   "Latur": {
-    "last_updated": "12/6/2026, 9:47:46 PM",
+    "last_updated": "12/7/2026, 4:39:44 AM",
     "weather": {
-      "temp": "23°C",
+      "temp": "19°C",
       "desc": "clear sky",
-      "humidity": "48%",
+      "humidity": "62%",
       "rain_prob": "Low/Moderate",
       "warning": "सामान्य हवामान"
     },
     "crops": {}
   },
   "Beed": {
-    "last_updated": "12/6/2026, 9:47:46 PM",
+    "last_updated": "12/7/2026, 4:39:44 AM",
     "weather": {
-      "temp": "24°C",
+      "temp": "20°C",
       "desc": "clear sky",
-      "humidity": "50%",
+      "humidity": "63%",
       "rain_prob": "Low/Moderate",
       "warning": "सामान्य हवामान"
     },
     "crops": {}
   },
   "Pune": {
-    "last_updated": "12/6/2026, 9:47:46 PM",
+    "last_updated": "12/7/2026, 4:39:44 AM",
     "weather": {
       "temp": "21°C",
       "desc": "clear sky",
@@ -33,86 +33,42 @@
     "crops": {}
   },
   "Nashik": {
-    "last_updated": "12/6/2026, 9:47:46 PM",
+    "last_updated": "12/7/2026, 4:39:44 AM",
     "weather": {
-      "temp": "22°C",
+      "temp": "19°C",
       "desc": "clear sky",
-      "humidity": "39%",
+      "humidity": "53%",
       "rain_prob": "Low/Moderate",
       "warning": "सामान्य हवामान"
     },
     "crops": {}
   },
   "Nagpur": {
-    "last_updated": "12/6/2026, 9:47:46 PM",
+    "last_updated": "12/7/2026, 4:39:44 AM",
     "weather": {
-      "temp": "24°C",
+      "temp": "17°C",
       "desc": "haze",
-      "humidity": "64%",
+      "humidity": "82%",
       "rain_prob": "Low/Moderate",
       "warning": "सामान्य हवामान"
     },
     "crops": {}
   },
   "Jalgaon": {
-    "last_updated": "12/6/2026, 9:47:46 PM",
+    "last_updated": "12/7/2026, 4:39:44 AM",
     "weather": {
-      "temp": "24°C",
+      "temp": "21°C",
       "desc": "clear sky",
-      "humidity": "32%",
+      "humidity": "44%",
       "rain_prob": "Low/Moderate",
       "warning": "सामान्य हवामान"
     },
     "crops": {}
   },
   "Satara": {
-    "last_updated": "12/6/2026, 9:47:46 PM",
+    "last_updated": "12/7/2026, 4:39:44 AM",
     "weather": {
-      "temp": "22°C",
-      "desc": "clear sky",
-      "humidity": "49%",
-      "rain_prob": "Low/Moderate",
-      "warning": "सामान्य हवामान"
-    },
-    "crops": {}
-  },
-  "Solapur": {
-    "last_updated": "12/6/2026, 9:47:46 PM",
-    "weather": {
-      "temp": "26°C",
-      "desc": "few clouds",
-      "humidity": "42%",
-      "rain_prob": "Low/Moderate",
-      "warning": "सामान्य हवामान"
-    },
-    "crops": {}
-  },
-  "Akola": {
-    "last_updated": "12/6/2026, 9:47:46 PM",
-    "weather": {
-      "temp": "25°C",
-      "desc": "clear sky",
-      "humidity": "42%",
-      "rain_prob": "Low/Moderate",
-      "warning": "सामान्य हवामान"
-    },
-    "crops": {}
-  },
-  "Amravati": {
-    "last_updated": "12/6/2026, 9:47:46 PM",
-    "weather": {
-      "temp": "23°C",
-      "desc": "clear sky",
-      "humidity": "45%",
-      "rain_prob": "Low/Moderate",
-      "warning": "सामान्य हवामान"
-    },
-    "crops": {}
-  },
-  "Kolhapur": {
-    "last_updated": "12/6/2026, 9:47:46 PM",
-    "weather": {
-      "temp": "22°C",
+      "temp": "19°C",
       "desc": "clear sky",
       "humidity": "62%",
       "rain_prob": "Low/Moderate",
@@ -120,85 +76,129 @@
     },
     "crops": {}
   },
-  "Aurangabad": {
-    "last_updated": "12/6/2026, 9:47:46 PM",
+  "Solapur": {
+    "last_updated": "12/7/2026, 4:39:44 AM",
     "weather": {
-      "temp": "23°C",
-      "desc": "haze",
+      "temp": "21°C",
+      "desc": "clear sky",
+      "humidity": "53%",
+      "rain_prob": "Low/Moderate",
+      "warning": "सामान्य हवामान"
+    },
+    "crops": {}
+  },
+  "Akola": {
+    "last_updated": "12/7/2026, 4:39:44 AM",
+    "weather": {
+      "temp": "21°C",
+      "desc": "clear sky",
+      "humidity": "54%",
+      "rain_prob": "Low/Moderate",
+      "warning": "सामान्य हवामान"
+    },
+    "crops": {}
+  },
+  "Amravati": {
+    "last_updated": "12/7/2026, 4:39:44 AM",
+    "weather": {
+      "temp": "19°C",
+      "desc": "clear sky",
+      "humidity": "55%",
+      "rain_prob": "Low/Moderate",
+      "warning": "सामान्य हवामान"
+    },
+    "crops": {}
+  },
+  "Kolhapur": {
+    "last_updated": "12/7/2026, 4:39:44 AM",
+    "weather": {
+      "temp": "20°C",
+      "desc": "few clouds",
       "humidity": "64%",
       "rain_prob": "Low/Moderate",
       "warning": "सामान्य हवामान"
     },
     "crops": {}
   },
-  "Sangli": {
-    "last_updated": "12/6/2026, 9:47:46 PM",
+  "Aurangabad": {
+    "last_updated": "12/7/2026, 4:39:44 AM",
     "weather": {
-      "temp": "25°C",
+      "temp": "19°C",
       "desc": "clear sky",
-      "humidity": "47%",
+      "humidity": "54%",
+      "rain_prob": "Low/Moderate",
+      "warning": "सामान्य हवामान"
+    },
+    "crops": {}
+  },
+  "Sangli": {
+    "last_updated": "12/7/2026, 4:39:44 AM",
+    "weather": {
+      "temp": "21°C",
+      "desc": "scattered clouds",
+      "humidity": "54%",
       "rain_prob": "Low/Moderate",
       "warning": "सामान्य हवामान"
     },
     "crops": {}
   },
   "Chandrapur": {
-    "last_updated": "12/6/2026, 9:47:46 PM",
+    "last_updated": "12/7/2026, 4:39:44 AM",
     "weather": {
-      "temp": "22°C",
+      "temp": "18°C",
       "desc": "clear sky",
-      "humidity": "56%",
+      "humidity": "70%",
       "rain_prob": "Low/Moderate",
       "warning": "सामान्य हवामान"
     },
     "crops": {}
   },
   "Ahmednagar": {
-    "last_updated": "12/6/2026, 9:47:46 PM",
+    "last_updated": "12/7/2026, 4:39:44 AM",
     "weather": {
-      "temp": "24°C",
+      "temp": "20°C",
       "desc": "clear sky",
-      "humidity": "46%",
+      "humidity": "59%",
       "rain_prob": "Low/Moderate",
       "warning": "सामान्य हवामान"
     },
     "crops": {}
   },
   "Bhandara": {
-    "last_updated": "12/6/2026, 9:47:46 PM",
+    "last_updated": "12/7/2026, 4:39:44 AM",
     "weather": {
-      "temp": "22°C",
+      "temp": "18°C",
       "desc": "clear sky",
-      "humidity": "58%",
+      "humidity": "74%",
       "rain_prob": "Low/Moderate",
       "warning": "सामान्य हवामान"
     },
     "crops": {}
   },
   "Buldhana": {
-    "last_updated": "12/6/2026, 9:47:46 PM",
+    "last_updated": "12/7/2026, 4:39:44 AM",
     "weather": {
-      "temp": "22°C",
+      "temp": "19°C",
       "desc": "clear sky",
-      "humidity": "47%",
+      "humidity": "55%",
       "rain_prob": "Low/Moderate",
       "warning": "सामान्य हवामान"
     },
     "crops": {}
   },
   "Dhule": {
-    "last_updated": "12/6/2026, 9:47:46 PM",
+    "last_updated": "12/7/2026, 4:39:44 AM",
     "weather": {
-      "temp": "26°C",
+      "temp": "22°C",
       "desc": "clear sky",
-      "humidity": "31%",
+      "humidity": "42%",
       "rain_prob": "Low/Moderate",
       "warning": "सामान्य हवामान"
     },
     "crops": {}
   },
   "Gadchiroli": {
-    "last_updated": "12/6/2026, 9:47:46 PM",
+    "last_updated": "12/7/2026, 4:39:44 AM",
     "weather": {
       "temp": "30°C",
       "desc": "Sunny",
@@ -209,40 +209,40 @@
     "crops": {}
   },
   "Gondia": {
-    "last_updated": "12/6/2026, 9:47:46 PM",
+    "last_updated": "12/7/2026, 4:39:44 AM",
     "weather": {
-      "temp": "21°C",
+      "temp": "17°C",
       "desc": "clear sky",
-      "humidity": "57%",
+      "humidity": "70%",
       "rain_prob": "Low/Moderate",
       "warning": "सामान्य हवामान"
     },
     "crops": {}
   },
   "Hingoli": {
-    "last_updated": "12/6/2026, 9:47:46 PM",
+    "last_updated": "12/7/2026, 4:39:44 AM",
     "weather": {
-      "temp": "24°C",
+      "temp": "20°C",
       "desc": "clear sky",
-      "humidity": "49%",
+      "humidity": "56%",
       "rain_prob": "Low/Moderate",
       "warning": "सामान्य हवामान"
     },
     "crops": {}
   },
   "Mumbai": {
-    "last_updated": "12/6/2026, 9:47:46 PM",
+    "last_updated": "12/7/2026, 4:39:44 AM",
     "weather": {
-      "temp": "29°C",
-      "desc": "smoke",
-      "humidity": "58%",
+      "temp": "25°C",
+      "desc": "haze",
+      "humidity": "61%",
       "rain_prob": "Low/Moderate",
       "warning": "सामान्य हवामान"
     },
     "crops": {}
   },
   "Nanded": {
-    "last_updated": "12/6/2026, 9:47:46 PM",
+    "last_updated": "12/7/2026, 4:39:44 AM",
     "weather": {
       "temp": "30°C",
       "desc": "Sunny",
@@ -253,31 +253,20 @@
     "crops": {}
   },
   "Nandurbar": {
-    "last_updated": "12/6/2026, 9:47:46 PM",
+    "last_updated": "12/7/2026, 4:39:44 AM",
     "weather": {
-      "temp": "25°C",
+      "temp": "22°C",
       "desc": "clear sky",
-      "humidity": "37%",
+      "humidity": "43%",
       "rain_prob": "Low/Moderate",
       "warning": "सामान्य हवामान"
     },
     "crops": {}
   },
   "Osmanabad": {
-    "last_updated": "12/6/2026, 9:47:46 PM",
+    "last_updated": "12/7/2026, 4:39:44 AM",
     "weather": {
-      "temp": "24°C",
-      "desc": "clear sky",
-      "humidity": "46%",
-      "rain_prob": "Low/Moderate",
-      "warning": "सामान्य हवामान"
-    },
-    "crops": {}
-  },
-  "Palghar": {
-    "last_updated": "12/6/2026, 9:47:46 PM",
-    "weather": {
-      "temp": "26°C",
+      "temp": "20°C",
       "desc": "clear sky",
       "humidity": "58%",
       "rain_prob": "Low/Moderate",
@@ -285,19 +274,30 @@
     },
     "crops": {}
   },
-  "Parbhani": {
-    "last_updated": "12/6/2026, 9:47:46 PM",
+  "Palghar": {
+    "last_updated": "12/7/2026, 4:39:44 AM",
     "weather": {
       "temp": "24°C",
       "desc": "clear sky",
-      "humidity": "49%",
+      "humidity": "53%",
+      "rain_prob": "Low/Moderate",
+      "warning": "सामान्य हवामान"
+    },
+    "crops": {}
+  },
+  "Parbhani": {
+    "last_updated": "12/7/2026, 4:39:44 AM",
+    "weather": {
+      "temp": "20°C",
+      "desc": "clear sky",
+      "humidity": "63%",
       "rain_prob": "Low/Moderate",
       "warning": "सामान्य हवामान"
     },
     "crops": {}
   },
   "Raigad": {
-    "last_updated": "12/6/2026, 9:47:46 PM",
+    "last_updated": "12/7/2026, 4:39:44 AM",
     "weather": {
       "temp": "30°C",
       "desc": "Sunny",
@@ -308,18 +308,18 @@
     "crops": {}
   },
   "Ratnagiri": {
-    "last_updated": "12/6/2026, 9:47:46 PM",
+    "last_updated": "12/7/2026, 4:39:44 AM",
     "weather": {
-      "temp": "25°C",
+      "temp": "23°C",
       "desc": "clear sky",
-      "humidity": "76%",
+      "humidity": "69%",
       "rain_prob": "Low/Moderate",
       "warning": "सामान्य हवामान"
     },
     "crops": {}
   },
   "Sindhudurg": {
-    "last_updated": "12/6/2026, 9:47:46 PM",
+    "last_updated": "12/7/2026, 4:39:44 AM",
     "weather": {
       "temp": "30°C",
       "desc": "Sunny",
@@ -330,55 +330,55 @@
     "crops": {}
   },
   "Thane": {
-    "last_updated": "12/6/2026, 9:47:46 PM",
+    "last_updated": "12/7/2026, 4:39:44 AM",
     "weather": {
-      "temp": "29°C",
-      "desc": "smoke",
-      "humidity": "58%",
+      "temp": "25°C",
+      "desc": "haze",
+      "humidity": "61%",
       "rain_prob": "Low/Moderate",
       "warning": "सामान्य हवामान"
     },
     "crops": {}
   },
   "Wardha": {
-    "last_updated": "12/6/2026, 9:47:46 PM",
+    "last_updated": "12/7/2026, 4:39:44 AM",
     "weather": {
-      "temp": "23°C",
+      "temp": "18°C",
       "desc": "clear sky",
-      "humidity": "55%",
+      "humidity": "70%",
       "rain_prob": "Low/Moderate",
       "warning": "सामान्य हवामान"
     },
     "crops": {}
   },
   "Washim": {
-    "last_updated": "12/6/2026, 9:47:46 PM",
+    "last_updated": "12/7/2026, 4:39:44 AM",
     "weather": {
-      "temp": "23°C",
+      "temp": "19°C",
       "desc": "clear sky",
-      "humidity": "48%",
+      "humidity": "55%",
       "rain_prob": "Low/Moderate",
       "warning": "सामान्य हवामान"
     },
     "crops": {}
   },
   "Yavatmal": {
-    "last_updated": "12/6/2026, 9:47:46 PM",
+    "last_updated": "12/7/2026, 4:39:44 AM",
     "weather": {
-      "temp": "23°C",
+      "temp": "19°C",
       "desc": "clear sky",
-      "humidity": "50%",
+      "humidity": "62%",
       "rain_prob": "Low/Moderate",
       "warning": "सामान्य हवामान"
     },
     "crops": {}
   },
   "Jalna": {
-    "last_updated": "12/6/2026, 9:47:46 PM",
+    "last_updated": "12/7/2026, 4:39:44 AM",
     "weather": {
-      "temp": "24°C",
+      "temp": "19°C",
       "desc": "clear sky",
-      "humidity": "55%",
+      "humidity": "58%",
       "rain_prob": "Low/Moderate",
       "warning": "सामान्य हवामान"
     },
